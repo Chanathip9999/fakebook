@@ -1,0 +1,298 @@
+/* Basic readable styling for the mini social app */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #222;
+}
+
+.container {
+    width: min(900px, 92%);
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #1877f2;
+    color: #fff;
+    padding: 12px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 22px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 14px;
+    font-weight: bold;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 18px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background: #1877f2;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #145fc4;
+}
+
+.message {
+    padding: 10px;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.message.error {
+    background: #ffe5e5;
+    color: #9e1b1b;
+}
+
+.message.success {
+    background: #e7f8ec;
+    color: #1f7a3f;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #555;
+}
+
+.post-header strong {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2937;
+    letter-spacing: 0.2px;
+}
+
+.feed-list {
+    margin-top: 4px;
+}
+
+.post {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.my-post {
+    background: #e8f5e9;
+    border: 2px solid #4caf50;
+}
+
+.post-author-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #1d4ed8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    border: 1px solid #bfdbfe;
+}
+
+.post-author-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.post-author-line {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.you-label {
+    font-size: 13px;
+    color: #166534;
+    font-weight: 600;
+}
+
+.your-post-badge {
+    font-size: 12px;
+    background: #22c55e;
+    color: #fff;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-weight: 700;
+}
+
+.post-time {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.post-owner-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.post-action-btn {
+    width: auto;
+    margin: 0;
+    padding: 6px 10px;
+    background: #fff;
+    color: #1f2937;
+    border: 1px solid #d1d5db;
+}
+
+.post-action-btn:hover {
+    background: #f3f4f6;
+}
+
+.post-action-btn.delete {
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+.post-content {
+    margin: 0 0 10px;
+    white-space: pre-wrap;
+}
+
+.post-image {
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.post-action-bar {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+.social-action-btn {
+    width: auto;
+    margin: 0;
+    background: #f3f4f6;
+    color: #1f2937;
+    border: 1px solid #d1d5db;
+    padding: 8px 14px;
+}
+
+.social-action-btn:hover {
+    background: #e5e7eb;
+}
+
+.comments-section {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.comments-section h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+}
+
+.comments-list {
+    max-height: 220px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.no-comments {
+    margin: 0 0 10px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.comment-item {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+}
+
+.comment-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.comment-meta strong {
+    color: #1f2937;
+}
+
+.comment-item p {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.comment-form {
+    margin-top: 10px;
+}
+
+.site-footer {
+    padding: 20px 0;
+    text-align: center;
+    color: #666;
+}
+
+@media (max-width: 700px) {
+    .post-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .post-owner-actions {
+        align-self: flex-end;
+    }
+}

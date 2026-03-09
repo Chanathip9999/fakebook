@@ -1,0 +1,131 @@
+.people-subtitle {
+    margin-top: 0;
+    color: #6b7280;
+}
+
+#userSearchInput {
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+
+.user-search-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.user-search-row #userSearchInput {
+    margin: 0;
+}
+
+.search-users-btn {
+    width: auto;
+    margin: 0;
+    padding: 10px 14px;
+}
+
+.users-grid,
+.requests-list {
+    display: grid;
+    gap: 12px;
+}
+
+.user-card,
+.request-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #1d4ed8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid #bfdbfe;
+    flex-shrink: 0;
+}
+
+.user-name,
+.request-text {
+    font-weight: 700;
+    color: #1f2937;
+}
+
+a.user-name {
+    text-decoration: none;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.view-profile-btn {
+    display: inline-block;
+    text-decoration: none;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px 10px;
+    color: #1f2937;
+    background: #f8fafc;
+    font-size: 14px;
+}
+
+.friend-status {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.friend-btn,
+.request-btn {
+    width: auto;
+    margin: 0;
+    padding: 8px 12px;
+}
+
+.friend-btn.pending {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+.friend-btn.friends {
+    background: #16a34a;
+}
+
+.request-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.request-btn.reject {
+    background: #b91c1c;
+}
+
+.empty-box {
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    padding: 14px;
+    color: #475569;
+    background: #f8fafc;
+}

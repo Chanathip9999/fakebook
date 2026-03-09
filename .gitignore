@@ -1,0 +1,14 @@
+# Node dependencies
+social_app/dm_server/node_modules/
+
+# Environment files
+social_app/dm_server/.env
+
+# Uploaded files (keep folder, ignore user files)
+social_app/uploads/*
+!social_app/uploads/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,88 @@
+.profile-hero {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.profile-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #dbeafe;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.profile-subtitle {
+    margin: 4px 0 0;
+    color: #64748b;
+}
+
+.profile-friend-actions {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+
+.profile-action-btn {
+    width: auto;
+    margin: 0;
+    padding: 8px 12px;
+}
+
+.profile-action-btn.reject {
+    background: #b91c1c;
+}
+
+.friend-state-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    border: 1px solid #d1d5db;
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.friend-state-tag.friends {
+    background: #dcfce7;
+    border-color: #86efac;
+    color: #166534;
+}
+
+.friend-state-tag.pending {
+    background: #fef3c7;
+    border-color: #fcd34d;
+    color: #92400e;
+}
+
+.profile-posts h3 {
+    margin-top: 0;
+}
+
+.profile-post-card {
+    margin-top: 12px;
+}
+
+.post-meta-time {
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.profile-post-content {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.profile-post-image {
+    margin-top: 10px;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}

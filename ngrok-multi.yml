@@ -1,0 +1,9 @@
+version: "2"
+authtoken: 2ccHYflHmKDzigbMyZFcId9GKAM_ZWL5xhHjSBYD8oMZcDME
+tunnels:
+  web:
+    proto: http
+    addr: 80
+  api:
+    proto: http
+    addr: 3001
